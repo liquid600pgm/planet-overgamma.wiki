@@ -8,29 +8,29 @@ The Smelter is used to smelt metals into alloys. It requires heat to function (a
 ## Recipes
 
 ### Bronze
-Heat: 600 HU
-Ingredients:
- - 3 Copper
- - 1 Tin
-Product: 4 Bronze
+ - Heat: 600 HU
+ - Ingredients:
+   - 3 Copper
+   - 1 Tin
+ - Product: 4 Bronze
 
 ### Constantan
-Heat: 800 HU
-Ingredients:
- - 1 Copper
- - 1 Nickel
-Product: 2 Constantan
+ - Heat: 800 HU
+ - Ingredients:
+   - 1 Copper
+   - 1 Nickel
+ - Product: 2 Constantan
 
 ### Electrum
-Heat: 400 HU
-Ingredients:
- - 1 Silver
- - 1 Gold
-Product: 2 Electrum
+ - Heat: 400 HU
+ - Ingredients:
+   - 1 Silver
+   - 1 Gold
+ - Product: 2 Electrum
 
 ### Invar
-Heat: 700
-Ingredients:
- - 2 Iron
- - 1 Nickel
-Product: 3 Invar
+ - Heat: 700
+ - Ingredients:
+   - 2 Iron
+   - 1 Nickel
+ - Product: 3 Invar
